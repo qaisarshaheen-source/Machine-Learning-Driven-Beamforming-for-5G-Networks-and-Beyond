@@ -2,11 +2,6 @@
 
 **Revolutionizing Wireless Communication using Machine Learning-Driven Beamforming for 5G Networks and Beyond**
 
-MS Thesis · Department of Computer Science · The Islamia University of Bahawalpur, Pakistan
-
-- **Author:** Muhammad Akhtar Khan
-- **Supervisor:** Dr. Qaisar Shaheen — Assistant Professor, Department of Computer Science
-
 ---
 
 ## Overview
@@ -98,4 +93,4 @@ The Classification Tree came out on top on every metric, with the two deep netwo
 
 ---
 
-*This repository accompanies the MS thesis submitted to the Department of Computer Science, The Islamia University of Bahawalpur, 2026.*
+
